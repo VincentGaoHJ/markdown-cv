@@ -3,12 +3,14 @@ layout: cv
 title: Haojun Gao's CV
 ---
 # Haojun Gao
-Major in Finance and Computer Scince, University of Electronic Science and Technology of China.
+Quant researcher, machine learning engineer, and cloud solution architect. Background in Business Analytics, Computer Science and Finance.
 
 <div id="webaddress">
-<a href="vincentgaohj@gmail">vincentgaohj@gmail</a>
-| <a href="http://gaohaojun.cn">My Personal Website</a>
+<a href="vincentgaohj@gmail">vincentgaohj@gmail.com</a>
+| <a href="http://gaohaojun.cn">Personal Website</a>
+| <a href="http://gaohaojun.cn">Photo Gallery</a>
 </div>
+
 
 
 ## Currently
@@ -86,5 +88,4 @@ __Lucasian professor of Mathematics__, Cambridge University
 <!-- ### Footer
 
 Last updated: May 2013 -->
-
 
