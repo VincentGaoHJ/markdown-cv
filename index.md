@@ -19,28 +19,36 @@ Standing on the shoulders of giants
 
 ### Specialized in
 
-Data Science, Social Computing, Information Extraction,  [Finance](https://gaohaojun.cn/Blog/)
+Data Science, Cloud Architecture, Quantitative Trading, and  [Finance](https://gaohaojun.cn/Blog/)
 
+__Research interests__
 
-### Research interests
-
-Information System, Information Extraction, Social Computing.
+Natural Language Processing, Information Retrieval, and Information System.
 
 
 ## EDUCATION
 
-`June 2016 - now`
-__UESTC, China.__
+`July 2020 - now`
+__National University of Singapore (NUS), Singapore.__
 
-- Bachelor's Degree
-`Dec. 2017 & Dec. 2018 & Dec. 2019`
-First-class Scholarship for Excellent Students
+- Master Science in Business Analytics (Jointly offered by School of Computing and Business School)
 
-`Dec. 2017`
-Suzhou Industrial Park Scholarship
+`Sep 2016 - Jun 2020  `
+__University of Electronic Science and Technology of China (UESTC), China.__
+
+- Dual Bachelor's Degree in **Computer Science** and **Finance**
 
 
-## ACHIEVEMENTS
+
+## CERTIFICATIONS
+
+`Dec. 2021`
+[AWS Certified Machine Learning - Specialty](https://aws.amazon.com/certification/certified-machine-learning-specialty/)
+
+`Dec. 2020`
+[AWS Certified Solutions Architect – Associate Certification](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
+
+### Achievements
 
 `2017 & 2018 & 2019`
 First-class Scholarship for Excellent Students
@@ -60,7 +68,7 @@ Advanced Individual in Social Practice
 
 ### Programming
 
-C/C++, Python, JAVA, MATLAB
+Python, JAVA, MATLAB, C/C++, HTML, CSS and JS
 
 ### Software
 
@@ -68,20 +76,22 @@ Spark, Hadoop, SPSS, WEKA, LaTeX, Office, Amazon Apache MXNet, S3, Aurora, and o
 
 ### Algorithms
 
-traditional machine leaning algorithms such as SVM and Naïve Bayes; ensemble methods such as XGboost and gcForest; deep learning algorithms including CNN, RNN, ResNet, VGG19, Attention Mechanism, Sequence to Sequence Model; and TensorFlow, PyTorch, and clustering algorithms and dimensionality reduction techniques.
+Traditional machine leaning algorithms such as SVM and Naïve Bayes; ensemble methods such as XGboost and gcForest; deep learning algorithms including CNN, RNN, ResNet, VGG19, Attention Mechanism, Sequence to Sequence Model; and TensorFlow, PyTorch, and clustering algorithms and dimensionality reduction techniques.
 
 
 ## LEADERSHIP
 
-`2018-2019`
-the Association for Science and Technology of the School of Economics and Management
+`2020-2022`
+Member, AWS Community Builder, AWS
 
-- Head
+`2020-2021`
+Member, Business Analytics Club, Business Analytics Center, NUS
+
+`2018-2019`
+Head, Association for Science and Technology, School of Management and Economics, UESTC
 
 `2017-2019`
-Innovation and Entrepreneurship Workshop Data Science Group of the University
-
-- Team Leader
+Team Leader, Data Science Group, Innovation and Entrepreneurship Workshop of the University, UESTC
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -95,15 +105,7 @@ Improved classification precision while maintaining the same level of recall wit
 
 Developed algorithm by using ensemble methods to refine representation learning and found a creative solution to the model’s heavy workload with gcForest achieving the state-of-the-art F-score.
 
-### Hate Speech Detection with Deep Learning Algorithm
 
-This research is inspired by Analysis of Hate Speech in Social Media, conducted by UCSB NLP Group
-
-Designed a searching pipeline module with python to collect data stream on social media and store on local server, used XXX to build Chinese and English dataset  
-
-Studied domestic and foreign literature, integrated the very deep convolutional neural network with a block attention module to build and train the detection model and overcome the challenges of the variety of platforms that incubate hate speech other than Twitter and the need to move beyond keyword-based methods that have been shown to miss many instances of hateful speech 
-
-Tested the approach and f1-score in English corpus increased by 7 percentage points and a rise of 3 percentage point in Chinese corpus
 
 ### Document Search Robot Development Using Amazon Lex and Amazon Elasticsearch Services
 
@@ -119,15 +121,41 @@ Built search robot by importing default template in Lex, integrated Web UI by us
 
 ### Chengdu ACTi Technology & Development Co., Ltd
 
-
-
 Rotated from assembly line work to module development, fulfilled customers’ demands by designing electronic circuits and conducting performance tests
 
 Solved a research dilemma within half a day by proactively organizing a special team to gather people involved in the entire production process
 
 Developed a sorting machine to solve the problem of mixed screws on the production line to improve work efficiency
 
-### Constructing Topical Concept Taxonomy with Adaptive Local Embedding and Clustering
+
+
+
+
+## NOTEWORTHY PROJECT
+
+### CLOUD ARCHITECTURE
+
+
+
+### MACHINE LEARNING
+
+`2018`
+
+__Hate Speech Detection with Deep Learning Algorithm__
+
+- This research is inspired by Analysis of Hate Speech in Social Media, conducted by UCSB NLP Group
+
+- Designed a searching pipeline module with python to collect data stream on social media and store on local server, used XXX to build Chinese and English dataset  
+
+- Studied domestic and foreign literature, integrated the very deep convolutional neural network with a block attention module to build and train the detection model and overcome the challenges of the variety of platforms that incubate hate speech other than Twitter and the need to move beyond keyword-based methods that have been shown to miss many instances of hateful speech 
+
+- Tested the approach and f1-score in English corpus increased by 7 percentage points and a rise of 3 percentage point in Chinese corpus
+
+
+
+`2017`
+
+__Constructing Topical Concept Taxonomy with Adaptive Local Embedding and Clustering__
 
 Applied non-negative matrix factorization and hierarchical clustering to construct a topical taxonomy in a recursive fashion
 
@@ -137,6 +165,9 @@ Established a concept extraction module for extracting concepts for every topic 
 
 Devised new topical taxonomy approach by constructing a smallest spanning tree with a greedy heurist algorithm
 
+
+
+### QUANT RESEARCH
 
 
 
