@@ -21,7 +21,7 @@ Standing on the shoulders of giants
 
 Data Science, Cloud Architecture, Quantitative Trading, and  [Finance](https://gaohaojun.cn/Blog/)
 
-__Research interests__
+### Research interests
 
 Natural Language Processing, Information Retrieval, and Information System.
 
@@ -29,12 +29,12 @@ Natural Language Processing, Information Retrieval, and Information System.
 ## EDUCATION
 
 `July 2020 - now`
-__National University of Singapore (NUS), Singapore.__
+__National University of Singapore (NUS), Singapore__
 
-- Master Science in Business Analytics (Jointly offered by School of Computing and Business School)
+- Master Science in **Business Analytics** (Jointly offered by School of Computing and Business School)
 
 `Sep 2016 - Jun 2020  `
-__University of Electronic Science and Technology of China (UESTC), China.__
+__University of Electronic Science and Technology of China (UESTC), China__
 
 - Dual Bachelor's Degree in **Computer Science** and **Finance**
 
@@ -143,29 +143,19 @@ Developed a sorting machine to solve the problem of mixed screws on the producti
 
 __Hate Speech Detection with Deep Learning Algorithm__
 
-- This research is inspired by Analysis of Hate Speech in Social Media, conducted by UCSB NLP Group
-
+ - This research is inspired by Analysis of Hate Speech in Social Media, conducted by UCSB NLP Group
 - Designed a searching pipeline module with python to collect data stream on social media and store on local server, used XXX to build Chinese and English dataset  
-
 - Studied domestic and foreign literature, integrated the very deep convolutional neural network with a block attention module to build and train the detection model and overcome the challenges of the variety of platforms that incubate hate speech other than Twitter and the need to move beyond keyword-based methods that have been shown to miss many instances of hateful speech 
-
 - Tested the approach and f1-score in English corpus increased by 7 percentage points and a rise of 3 percentage point in Chinese corpus
 
-
-
-`2017`
+`2017-2018`
 
 __Constructing Topical Concept Taxonomy with Adaptive Local Embedding and Clustering__
 
-Applied non-negative matrix factorization and hierarchical clustering to construct a topical taxonomy in a recursive fashion
-
-Built a hierarchical co-clustering module by using non-negative matrix tri-factorization for allocating attractions and things of interest to topics when splitting coarse topics into fine-grained ones
-
-Established a concept extraction module for extracting concepts for every topic which maintains strong discriminative power at different levels of the taxonomy
-
-Devised new topical taxonomy approach by constructing a smallest spanning tree with a greedy heurist algorithm
-
-
+- Applied non-negative matrix factorization and hierarchical clustering to construct a topical taxonomy in a recursive fashion
+- Built a hierarchical co-clustering module by using non-negative matrix tri-factorization for allocating attractions and things of interest to topics when splitting coarse topics into fine-grained ones
+- Established a concept extraction module for extracting concepts for every topic which maintains strong discriminative power at different levels of the taxonomy
+- Devised new topical taxonomy approach by constructing a smallest spanning tree with a greedy heurist algorithm
 
 ### QUANT RESEARCH
 
