@@ -95,15 +95,37 @@ Team Leader, Data Science Group, Innovation and Entrepreneurship Workshop of the
 
 ## PROFESSIONAL EXPERIENCE
 
-### Multi-label Text Classification Research
+`Oct 2020 - Oct 2021`
 
-Applied deep learning algorithm and machine learning algorithm to conduct multi-label classification of senior high school questions by subject and successfully meet the benchmark.
+__Cloud Architect and Machine Learning Enginner, POODLE FINANCE TECHNOLOGY CO., LTD__, Singapore
 
-Used TFIDF and Word2Vec to preprocess the raw data, applied CNN, Char-CNN, RF and SVM to process multi-label text classification; found efficiency of this method lacking 
+Concurrent projects:
 
-Improved classification precision while maintaining the same level of recall with hierarchical attention networks, which excavated more hierarchical features and sequential information.
+1) Machine Learning & Finance Modeling
 
-Developed algorithm by using ensemble methods to refine representation learning and found a creative solution to the model’s heavy workload with gcForest achieving the state-of-the-art F-score.
+- Start-up based in Singapore. Responsible for U.S. stock related data and model ETL. Use cleaned financial report
+data, and unstructured text data to automatically generate a general analysis of the fundamentals of listed
+companies, including the company's growth, valuation, management capabilities, and financial health.
+- Use web crawler technique to collect public UGC content in social media. Use the DistilBERT model to analyze the
+emotional distribution of listed companies.
+
+2) Cloud Architecture & Backend Development
+
+- Designed a high availability cloud architecture for the company to migrate the business to the Cloud. Which
+considered cost control via serverless architecture, access management through IAM role, and disaster recovery
+through DynamoDB replication cross Availability Zones. Greatly reduce the total expenditure by 40%.
+- Responsible for agile development, having good understanding of Jira workflow, team environment management,
+and automation through CloudFormation and python script.
+
+
+__Multi-label Text Classification Research__
+
+
+
+- Applied deep learning algorithm and machine learning algorithm to conduct multi-label classification of senior high school questions by subject and successfully meet the benchmark.
+- Used TFIDF and Word2Vec to preprocess the raw data, applied CNN, Char-CNN, RF and SVM to process multi-label text classification; found efficiency of this method lacking 
+- Improved classification precision while maintaining the same level of recall with hierarchical attention networks, which excavated more hierarchical features and sequential information.
+- Developed algorithm by using ensemble methods to refine representation learning and found a creative solution to the model’s heavy workload with gcForest achieving the state-of-the-art F-score.
 
 
 
@@ -129,37 +151,31 @@ Developed a sorting machine to solve the problem of mixed screws on the producti
 
 
 
-
-
-## NOTEWORTHY PROJECT
-
-### CLOUD ARCHITECTURE
-
-
-
-### MACHINE LEARNING
-
 `2018`
 
 __Hate Speech Detection with Deep Learning Algorithm__
 
- - This research is inspired by Analysis of Hate Speech in Social Media, conducted by UCSB NLP Group
+- This research is inspired by Analysis of Hate Speech in Social Media, conducted by UCSB NLP Group
+
 - Designed a searching pipeline module with python to collect data stream on social media and store on local server, used XXX to build Chinese and English dataset  
+
 - Studied domestic and foreign literature, integrated the very deep convolutional neural network with a block attention module to build and train the detection model and overcome the challenges of the variety of platforms that incubate hate speech other than Twitter and the need to move beyond keyword-based methods that have been shown to miss many instances of hateful speech 
+
 - Tested the approach and f1-score in English corpus increased by 7 percentage points and a rise of 3 percentage point in Chinese corpus
+
+
 
 `2017-2018`
 
 __Constructing Topical Concept Taxonomy with Adaptive Local Embedding and Clustering__
 
 - Applied non-negative matrix factorization and hierarchical clustering to construct a topical taxonomy in a recursive fashion
+
 - Built a hierarchical co-clustering module by using non-negative matrix tri-factorization for allocating attractions and things of interest to topics when splitting coarse topics into fine-grained ones
+
 - Established a concept extraction module for extracting concepts for every topic which maintains strong discriminative power at different levels of the taxonomy
+
 - Devised new topical taxonomy approach by constructing a smallest spanning tree with a greedy heurist algorithm
-
-### QUANT RESEARCH
-
-
 
 
 
