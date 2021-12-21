@@ -84,27 +84,28 @@ Traditional machine leaning algorithms such as SVM and Naïve Bayes; ensemble me
 
 ## LEADERSHIP
 
-`2020-2022`
+`Apr 2020 - Apr 2022`
 AWS Community Builder, AWS
 
-`2018-2019`
-Head, Association for Science and Technology, School of Management and Economics, UESTC
+`Jul 2018 - Jul 2019`
+Head, Innovation and Entrepreneurship Workshop of the University, UESTC
 
-`2017-2019`
+`Jul 2017 - Jul 2018`
 Team Leader, Data Science Group, Innovation and Entrepreneurship Workshop of the University, UESTC
 
 ## PROFESSIONAL EXPERIENCE
 
-`Nov 2021 - `
+`Nov 2021 - Feb 2022`
 
 __Quant Researcher, [Shanghai Qianxiang Asset Management](http://www.qxinvest.com/website/w/h)__, Shanghai, China
 
 Concurrent Duty:
-1) Data Streaming ETL Pipeline
+
+__1) Data Streaming ETL Pipeline__
 
 - Participated in the systematic CTA that relying on automated trading strategies and models
 
-2) Deep Learning Engineering
+__2) Deep Learning Engineering__
 
 - Used unstructured data, such as news and user genarated content in social media, to create new indicator, which could be integrated into the current strategy and pattern-based model.
 
@@ -115,12 +116,12 @@ __Cloud Architect and Machine Learning Enginner, Poodle Finance Technology Co, L
 
 Concurrent projects:
 
-1) Machine Learning & Finance Modeling
+__1) Machine Learning & Finance Modeling__
 
 - Start-up based in Singapore. Responsible for U.S. stock related data and model ETL. Use cleaned financial report data, and unstructured text data to automatically generate a general analysis of the fundamentals of listed companies, including the company's growth, valuation, management capabilities, and financial health.
 - Use web crawler technique to collect public UGC content in social media. Use the DistilBERT model to analyze the emotional distribution of listed companies.
 
-2) Cloud Architecture & Backend Development
+__2) Cloud Architecture & Backend Development__
 
 - Designed a high availability cloud architecture for the company to migrate the business to the Cloud. Which considered cost control via serverless architecture, access management through IAM role, and disaster recovery through DynamoDB replication cross Availability Zones. Greatly reduce the total expenditure by 40%.
 - Responsible for agile development, having good understanding of Jira workflow, team environment management, and automation through CloudFormation and python script.
@@ -171,7 +172,7 @@ __Project Member and Paper Co-author, ["Surviving Covid-19: Recovery Curves of M
 __Lead Author, ["The Causal Impact of Mall Entry of Incumbments: the Role of Substitution, Agglomeration and Life Cycle"](https://www.abstractsonline.com/pp8/#!/9092/presentation/584)__
 
 - Revealed the driving mechanism of customer transactions in shopping malls, including study of agglomeration effect, substitution effect, and their alternation in business districts’ life cycle
-- Paper and findings were accepted by and shared at INFORMS Marketing Science Conference 2020
+- Paper and findings were accepted by and shared at [INFORMS Marketing Science Conference 2020](https://conferences.fuqua.duke.edu/isms/) (Online due to Covid-19)
 
 ## NOTEWORTHY PROJECT
 
