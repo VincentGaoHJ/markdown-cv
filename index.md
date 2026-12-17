@@ -3,11 +3,10 @@ layout: cv
 title: Haojun Gao
 ---
 # Haojun Gao
-AI strategist and cloud solutions architect working at the intersection of large language models, cloud computing, and finance.
+AI Solution Architect working at the intersection of large language models, cloud computing, and commercialization.
 
 <div id="webaddress">
-<a href="mailto:vincentgaohj@gmail.com">vincentgaohj@gmail.com</a>
-| <a href="mailto:haojun.gao@u.nus.edu">haojun.gao@u.nus.edu</a>
+<a href="mailto:vincentgaohj@163.com">vincentgaohj@163.com</a>
 | +86 137 0106 2275
 | <a href="https://www.linkedin.com/in/haojun-gao/">LinkedIn</a>
 | <a href="https://github.com/VincentGaoHJ">GitHub</a>
@@ -18,19 +17,19 @@ AI strategist and cloud solutions architect working at the intersection of large
 
 ## PROFILE
 
-AI strategist and cloud solutions architect with a background in large language models, applied machine learning, and quantitative finance. I work at the intersection of business and engineering — turning market and customer needs into cloud solutions, business models, and products that scale. I combine technical depth in cloud-native architecture and NLP with commercial fluency in pricing and go-to-market strategy, from customer discovery and POC validation through commercial rollout. Currently at DeepSeek.
+AI Solution Architect with a background in large language models, applied machine learning, and quantitative finance. I work at the intersection of business and engineering — turning market and customer needs into cloud solutions, business models, and products that scale. I combine technical depth in cloud-native architecture and NLP with commercial fluency in pricing and go-to-market strategy, from customer discovery and POC validation through commercial rollout. Currently at DeepSeek, working on early commercialization solution exploration for foundation models.
 
-**Focus areas:** LLM commercialization · Cloud solution architecture · Public-cloud pricing and business design · Applied machine learning · Quantitative finance
+**Focus areas:** Early-stage LLM commercialization · Cloud solution architecture · Public-cloud pricing and business design · Applied machine learning · Quantitative finance
 
 ## EXPERIENCE
 
 `Dec 2026 – Present`
 
-__AI Strategy & Industry Research, [DeepSeek](https://www.deepseek.com/)__, Beijing, China
+__AI Solution Architect, [DeepSeek](https://www.deepseek.com/)__, Beijing, China
 
-- Research the commercial LLM market, including model launches, token share, API pricing, and demand trends, to inform product and strategy decisions.
-- Build quantitative frameworks and dashboards to track market share, usage health, and customer adoption across model providers.
-- Evaluate frontier model releases and competitive dynamics, and translate findings into recommendations for product, pricing, and business strategy.
+- Lead exploratory solution work for DeepSeek's early commercialization phase — from high-value use-case discovery and solution design to prototyping product concepts and go-to-market approaches.
+- Work across research, product, and engineering teams to translate frontier model capabilities into feasible commercial solutions.
+- Track market demand, competitive landscape, and pricing dynamics to inform early commercialization strategy.
 
 `Apr 2026 – Nov 2026`
 
