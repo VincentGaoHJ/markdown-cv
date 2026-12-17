@@ -192,3 +192,88 @@ strong {
 @media only screen and (max-width: 480px) {
 	make one column somehow...
 }*/
+
+/* --- CV layout: date column and responsive layout --- */
+
+#webaddress {
+	width: 65%;
+}
+
+h2, h3 {
+	width: 15%;
+}
+
+p code {
+	left: -172px;
+	width: 150px;
+	text-align: right;
+	white-space: normal;
+	line-height: 1.25;
+}
+
+@media only screen and (max-width: 991px) {
+	body {
+		margin: 1.25rem 1.25rem 2rem;
+		font-size: 90%;
+		line-height: 1.55;
+	}
+
+	h1 {
+		position: static;
+		width: auto;
+		font-size: 2.35em;
+		line-height: 1.1;
+	}
+
+	h1 + p {
+		font-size: 1em;
+	}
+
+	h2, h3 {
+		position: static;
+		top: auto;
+		width: auto;
+		text-align: left;
+	}
+
+	h2 {
+		margin-top: 2em;
+		font-size: 1.05em;
+		letter-spacing: 0.04em;
+	}
+
+	h3 {
+		margin-top: 1.35em;
+		font-size: 1em;
+	}
+
+	p, ul, #webaddress {
+		position: static;
+		left: auto;
+		width: auto;
+	}
+
+	p {
+		margin-bottom: 0.65em;
+	}
+
+	ul {
+		margin-top: 0.25em;
+		margin-bottom: 1em;
+	}
+
+	#webaddress {
+		margin-top: 1em;
+		line-height: 1.8;
+	}
+
+	p code {
+		position: static;
+		display: block;
+		width: auto;
+		margin: 0 0 0.2em;
+		text-align: left;
+		white-space: normal;
+		line-height: 1.3;
+	}
+}

@@ -189,6 +189,21 @@ strong {
 	visibility: hidden;
 }
 
+/* --- CV layout: keep dates readable in print --- */
+
+#webaddress {
+	width: 70%;
+}
+
+p code {
+	position: static;
+	display: block;
+	width: auto;
+	margin: 0 0 0.15em;
+	text-align: left;
+	white-space: normal;
+	line-height: 1.3;
+}
 
 
 
