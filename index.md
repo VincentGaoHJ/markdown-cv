@@ -17,9 +17,27 @@ AI Solution Architect working at the intersection of large language models, clou
 
 ## PROFILE
 
-AI Solution Architect with a background in large language models, applied machine learning, and quantitative finance. I work at the intersection of business and engineering — turning market and customer needs into cloud solutions, business models, and products that scale. I combine technical depth in cloud-native architecture and NLP with commercial fluency in pricing and go-to-market strategy, from customer discovery and POC validation through commercial rollout. Currently at DeepSeek, working on early commercialization solution exploration for foundation models.
+<div class="cv-profile" markdown="1">
 
-**Focus areas:** Early-stage LLM commercialization · Cloud solution architecture · Public-cloud pricing and business design · Applied machine learning · Quantitative finance
+AI Solution Architect with a background in large language models, applied machine learning, and quantitative finance. I work at the intersection of business and engineering — turning market and customer needs into cloud solutions, business models, and products that scale.
+
+My experience spans early-stage LLM commercialization, industry solution strategy, public-cloud pricing and business design, and end-to-end go-to-market — from customer discovery and solution architecture through POC validation, commercial rollout, delivery, and ecosystem partnerships.
+
+**At DeepSeek,** I lead exploratory solution work for the early commercialization of foundation models, translating frontier model capabilities into feasible commercial solutions across research, product, and engineering teams. **Previously at Huawei Cloud,** I owned LLM industry solution strategy, led AI business for the gaming vertical with revenue-growth accountability, and designed pricing and business models for public-cloud AI and big-data services, including strategic LLM and agent services.
+
+I combine technical depth in cloud-native architecture, NLP, and applied ML with commercial fluency in pricing, profitability, and go-to-market strategy. Earlier experience includes building cloud platforms for high-frequency quantitative trading, applying NLP to quantitative investment, and co-founding a natural-language value-investing startup.
+
+</div>
+
+<div class="cv-focus">
+<span class="cv-focus-label">Focus areas</span>
+<span class="cv-focus-item">Early-stage LLM commercialization</span>
+<span class="cv-focus-item">LLM industry solutions &amp; ecosystem</span>
+<span class="cv-focus-item">Cloud solution architecture</span>
+<span class="cv-focus-item">Public-cloud pricing and business design</span>
+<span class="cv-focus-item">Applied machine learning &amp; NLP</span>
+<span class="cv-focus-item">Quantitative finance</span>
+</div>
 
 ## EXPERIENCE
 

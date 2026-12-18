@@ -242,6 +242,55 @@ h2, h3 {
 	margin: 0 0 0.35em;
 }
 
+.cv-profile p {
+	margin-bottom: 0.85em;
+}
+
+.cv-profile p:first-of-type {
+	font-size: 1.06em;
+	line-height: 1.55;
+}
+
+.cv-profile p:last-child {
+	margin-bottom: 0;
+}
+
+.cv-focus {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.4em 0.45em;
+	margin-left: 418px;
+	width: calc(100% - 418px);
+	max-width: 824px;
+	margin-top: 0.9em;
+	padding-top: 0.8em;
+	border-top: 1px solid #e5e5e5;
+	font-size: 0.9em;
+	line-height: 1.5;
+}
+
+.cv-focus-label {
+	flex: 0 0 100%;
+	margin-bottom: 0.1em;
+	color: #a00;
+	font-size: 0.78em;
+	font-weight: bold;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.cv-focus-item {
+	display: inline-block;
+	padding: 0.08em 0.55em;
+	border: 1px solid #e2e2e2;
+	border-radius: 3px;
+	background: #fafafa;
+	color: #444;
+	font-size: 0.95em;
+	line-height: 1.65;
+}
+
 .cv-entry .cv-body > :last-child {
 	margin-bottom: 0;
 }
@@ -345,6 +394,12 @@ h2, h3 {
 	.cv-date {
 		text-align: left;
 		margin-bottom: 0.2em;
+	}
+
+	.cv-focus {
+		margin-left: 0;
+		width: auto;
+		max-width: none;
 	}
 
 	.cv-subrole-title {
