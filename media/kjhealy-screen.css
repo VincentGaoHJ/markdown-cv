@@ -193,22 +193,76 @@ strong {
 	make one column somehow...
 }*/
 
-/* --- CV layout: date column and responsive layout --- */
+/* --- CV layout: entry grid, date column and responsive layout --- */
 
 #webaddress {
 	width: 65%;
 }
 
 h2, h3 {
-	width: 15%;
+	width: 220px;
 }
 
-p code {
-	left: -172px;
-	width: 150px;
+.cv-entry {
+	display: grid;
+	grid-template-columns: 150px minmax(0, 1fr);
+	column-gap: 22px;
+	align-items: baseline;
+	margin-left: 246px;
+	max-width: 996px;
+	margin-bottom: 1.5em;
+}
+
+.cv-date {
+	color: #999;
+	font-family: Menlo, monospace, sans-serif;
+	font-size: 0.82em;
+	line-height: 1.5;
 	text-align: right;
-	white-space: normal;
-	line-height: 1.25;
+}
+
+.cv-entry .cv-body p,
+.cv-entry .cv-body ul,
+.cv-subrole ul {
+	position: static;
+	left: auto;
+	width: auto;
+}
+
+.cv-entry .cv-body p {
+	margin: 0 0 0.35em;
+}
+
+.cv-entry .cv-body > :last-child {
+	margin-bottom: 0;
+}
+
+.cv-entry .cv-body ul {
+	margin: 0.15em 0 0;
+}
+
+.cv-subroles {
+	margin-top: 0.9em;
+}
+
+.cv-subrole + .cv-subrole {
+	margin-top: 1.15em;
+}
+
+.cv-subrole-title {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1em;
+	margin: 0 0 0.3em;
+}
+
+.cv-role-date {
+	color: #999;
+	font-family: Menlo, monospace, sans-serif;
+	font-size: 0.82em;
+	line-height: 1.5;
+	white-space: nowrap;
 }
 
 @media only screen and (max-width: 991px) {
@@ -267,13 +321,20 @@ p code {
 		line-height: 1.8;
 	}
 
-	p code {
-		position: static;
+	.cv-entry {
 		display: block;
-		width: auto;
-		margin: 0 0 0.2em;
+		margin-left: 0;
+		max-width: none;
+		margin-bottom: 1.4em;
+	}
+
+	.cv-date {
 		text-align: left;
-		white-space: normal;
-		line-height: 1.3;
+		margin-bottom: 0.2em;
+	}
+
+	.cv-subrole-title {
+		flex-wrap: wrap;
+		gap: 0.15em 0.8em;
 	}
 }

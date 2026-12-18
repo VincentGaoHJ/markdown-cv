@@ -23,109 +23,168 @@ AI Solution Architect with a background in large language models, applied machin
 
 ## EXPERIENCE
 
-`Dec 2026 – Present`
+<div class="cv-entry">
+<div class="cv-date">Dec 2026 – Present</div>
+<div class="cv-body" markdown="1">
 
-__AI Solution Architect, [DeepSeek](https://www.deepseek.com/)__, Beijing, China
+**AI Solution Architect, [DeepSeek](https://www.deepseek.com/)**, Beijing, China
 
 - Lead exploratory solution work for DeepSeek's early commercialization phase — from high-value use-case discovery and solution design to prototyping product concepts and go-to-market approaches.
 - Work across research, product, and engineering teams to translate frontier model capabilities into feasible commercial solutions.
 - Track market demand, competitive landscape, and pricing dynamics to inform early commercialization strategy.
 
-`Apr 2026 – Nov 2026`
+</div>
+</div>
 
-__LLM Industry Solution Architect, [Huawei Cloud](https://www.huaweicloud.com/intl/en-us/)__, Shenzhen, China
+<div class="cv-entry">
+<div class="cv-date">Oct 2022 – Nov 2026</div>
+<div class="cv-body">
+<p><strong>Huawei Cloud</strong>, Shenzhen, China</p>
+<div class="cv-subroles">
+<div class="cv-subrole">
+<div class="cv-subrole-title"><strong>LLM Industry Solution Architect</strong><span class="cv-role-date">Apr 2026 – Nov 2026</span></div>
+<ul>
+<li>Owned solution strategy for Huawei Cloud's newly formed LLM industry vertical, designing cloud architectures across compute resources, data-center operations, and global compute-and-storage networks for large-model companies.</li>
+<li>Partnered with ecosystem teams to co-design joint solutions and commercial models with leading LLM vendors.</li>
+<li>Supported vendors end-to-end through POC validation, commercialization, delivery, and customer relationship management; continuously enabled new state-of-the-art models on Huawei's Ascend ecosystem.</li>
+</ul>
+</div>
+<div class="cv-subrole">
+<div class="cv-subrole-title"><strong>Internet AI Solution Architect (Gaming)</strong><span class="cv-role-date">May 2024 – Apr 2026</span></div>
+<ul>
+<li>Served as solution architect and AI business lead for Huawei Cloud's gaming vertical, accountable for revenue-growth targets and solution competitiveness.</li>
+<li>Drove adoption of LLMs, agents, and cloud gaming in China's gaming industry, and replicated successful practices in Latin America and Asia-Pacific.</li>
+<li>Influenced capability upgrades across core cloud products and strengthened Huawei Cloud's gaming solution portfolio.</li>
+</ul>
+</div>
+<div class="cv-subrole">
+<div class="cv-subrole-title"><strong>Public Cloud Pricing &amp; Business Design</strong><span class="cv-role-date">Oct 2022 – May 2024</span></div>
+<ul>
+<li>Owned business design and pricing for Huawei Cloud's public-cloud AI and big-data services. Led end-to-end commercial design for new LLM, agent, and data-lake services, covering business models, value positioning, profitability, competitive pricing, and go-to-market reviews.</li>
+<li>Designed the pricing strategy for strategic LLM services, approved by management and launched successfully, supporting business targets.</li>
+<li>Presented key proposals and recommendations directly to the President of Huawei Cloud and the President of the Public Cloud Business Unit.</li>
+<li>Contributed to business-model design, pricing, and profitability analysis for a national strategic project.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
 
-- Owned solution strategy for Huawei Cloud's newly formed LLM industry vertical, designing cloud architectures across compute resources, data-center operations, and global compute-and-storage networks for large-model companies.
-- Partnered with ecosystem teams to co-design joint solutions and commercial models with leading LLM vendors.
-- Supported vendors end-to-end through POC validation, commercialization, delivery, and customer relationship management; continuously enabled new state-of-the-art models on Huawei's Ascend ecosystem.
+<div class="cv-entry">
+<div class="cv-date">Apr 2022 – Sep 2022</div>
+<div class="cv-body" markdown="1">
 
-`May 2024 – Apr 2026`
-
-__Internet AI Solution Architect (Gaming), Huawei Cloud__, Shenzhen, China
-
-- Served as solution architect and AI business lead for Huawei Cloud's gaming vertical, accountable for revenue-growth targets and solution competitiveness.
-- Drove adoption of LLMs, agents, and cloud gaming in China's gaming industry, and replicated successful practices in Latin America and Asia-Pacific.
-- Influenced capability upgrades across core cloud products and strengthened Huawei Cloud's gaming solution portfolio.
-
-`Oct 2022 – May 2024`
-
-__Public Cloud Pricing & Business Design, Huawei Cloud__, Shenzhen, China
-
-- Owned business design and pricing for Huawei Cloud's public-cloud AI and big-data services. Led end-to-end commercial design for new LLM, agent, and data-lake services, covering business models, value positioning, profitability, competitive pricing, and go-to-market reviews.
-- Designed the pricing strategy for strategic LLM services, approved by management and launched successfully, supporting business targets.
-- Presented key proposals and recommendations directly to the President of Huawei Cloud and the President of the Public Cloud Business Unit.
-- Contributed to business-model design, pricing, and profitability analysis for a national strategic project.
-
-`Apr 2022 – Sep 2022`
-
-__Cloud Infrastructure Engineer (Intern), Beijing Qianxiang Private Fund Management Co., Ltd.__, Shanghai, China
+**Cloud Infrastructure Engineer (Intern), Beijing Qianxiang Private Fund Management Co., Ltd.**, Shanghai, China
 
 - Built and operated the company's cloud platform for high-frequency quantitative trading, supporting daily trading activity in the tens of billions of RMB.
 - Introduced and optimized elastic scheduling of cloud resources, reducing latency on critical trading paths and improving strategy execution.
 - Independently designed and implemented company-wide cost monitoring and real-time cost attribution for every trade and resource; reduced technology operating costs by 15%.
 
-`Oct 2021 – Mar 2022`
+</div>
+</div>
 
-__Deep Learning Algorithm Engineer (Intern), Shanghai Qianxiang Asset Management Co., Ltd.__, Shanghai, China
+<div class="cv-entry">
+<div class="cv-date">Oct 2021 – Mar 2022</div>
+<div class="cv-body" markdown="1">
+
+**Deep Learning Algorithm Engineer (Intern), Shanghai Qianxiang Asset Management Co., Ltd.**, Shanghai, China
 
 - Explored NLP for quantitative investment, evaluating BERT and Transformer architectures on live futures data to improve strategy prediction and returns.
 - Built and iterated NLP models for large-scale alternative text — news, earnings reports, and analyst notes — for sentiment analysis, event extraction, and topic modeling.
 - Extracted multiple effective alpha factors from unstructured text to support data-driven investment decisions.
 
-`Oct 2020 – Oct 2021`
+</div>
+</div>
 
-__Co-founder & CTO, Poodle Finance__, Singapore
+<div class="cv-entry">
+<div class="cv-date">Oct 2020 – Oct 2021</div>
+<div class="cv-body" markdown="1">
+
+**Co-founder &amp; CTO, Poodle Finance**, Singapore
 
 - Co-founded a startup and led development of its core product: a natural-language-based value-investing platform supported by NUS startup funding and The Furnace incubator.
 - Built a data-intelligence engine that used language models to transform unstructured information into structured insights on company growth, valuation, and financial health, creating an automated fundamental-analysis pipeline across financial reports, high-frequency market data, and alternative text.
 - Designed a highly available, elastic cloud-native architecture using serverless computing and global data replication, achieving zero-downtime disaster recovery while optimizing cost structure.
 
-`Sep 2019 – Aug 2020`
+</div>
+</div>
 
-__Machine Learning Engineer, Shanghai Scishang Data Technology Co., Ltd.__, Shanghai, China
+<div class="cv-entry">
+<div class="cv-date">Sep 2019 – Aug 2020</div>
+<div class="cv-body" markdown="1">
+
+**Machine Learning Engineer, Shanghai Scishang Data Technology Co., Ltd.**, Shanghai, China
 
 - Built time-series forecasting models for shopping-mall foot traffic across 1,000+ large malls in China using XGBoost and deep learning, producing six-month forecasts with confidence intervals.
 - Created an interpretable traffic-source analysis system using an optimized SHAP algorithm; the modeling approach became an industry standard.
 
-`Jul 2018 – Sep 2018; Jul 2019 – Sep 2019`
+</div>
+</div>
 
-__Solutions Architect Intern, Amazon Web Services (AWS) China__
+<div class="cv-entry">
+<div class="cv-date">Jul 2018 – Sep 2018;<br>Jul 2019 – Sep 2019</div>
+<div class="cv-body" markdown="1">
+
+**Solutions Architect Intern, Amazon Web Services (AWS) China**
 
 - Designed a serverless machine-learning deployment solution on AWS, enabling a client's data team to stream incremental data to models while the AI team managed model updates, versioning, and real-time predictions.
 - Built a website log analysis system with dashboards for user-perceived latency, availability reporting, and daily alarm triggers.
 
-`Jun 2017 – Jul 2019`
+</div>
+</div>
 
-__NLP Engineer & Research Assistant, Electronic Commerce Lab, School of Economics and Management, UESTC__, Chengdu, China
+<div class="cv-entry">
+<div class="cv-date">Jun 2017 – Jul 2019</div>
+<div class="cv-body" markdown="1">
+
+**NLP Engineer &amp; Research Assistant, Electronic Commerce Lab, School of Economics and Management, UESTC**, Chengdu, China
 
 - Proposed an unsupervised hierarchical topic model based on non-negative matrix factorization to generate layered taxonomies from massive unstructured text; implemented large-scale sparse-matrix computation with Hadoop and Spark.
 - Integrated deep convolutional networks with a block attention mechanism for hate-speech detection, improving F1 by 7 percentage points on English corpora and 3 percentage points on Chinese corpora.
 
-`2016`
+</div>
+</div>
 
-__Hardware Solution Test Engineer, Chengdu ACTi Technology & Development Co., Ltd.__, Chengdu, China
+<div class="cv-entry">
+<div class="cv-date">2016</div>
+<div class="cv-body" markdown="1">
+
+**Hardware Solution Test Engineer, Chengdu ACTi Technology &amp; Development Co., Ltd.**, Chengdu, China
 
 - Rotated from assembly-line work to module development, designing electronic circuits and conducting performance tests for customer requirements.
 - Developed a sorting machine to resolve mixed-screw issues on the production line and improve efficiency.
 
+</div>
+</div>
+
 ## EDUCATION
 
-`Sep 2020 – Jul 2022`
+<div class="cv-entry">
+<div class="cv-date">Sep 2020 – Jul 2022</div>
+<div class="cv-body" markdown="1">
 
-__National University of Singapore (NUS)__, Singapore
+**National University of Singapore (NUS)**, Singapore
 
 - **Master of Science in Business Analytics** (jointly offered by the School of Computing and NUS Business School)
 - Coursework: Data Warehousing, Advanced Analytics and Machine Learning, Big Data Analytics Technology, Cloud Computing
 - NUS Business Analytics Club Member; The Furnace Startups Incubator Member
 
-`Sep 2016 – Jul 2020`
+</div>
+</div>
 
-__University of Electronic Science and Technology of China (UESTC)__, Chengdu, China
+<div class="cv-entry">
+<div class="cv-date">Sep 2016 – Jul 2020</div>
+<div class="cv-body" markdown="1">
+
+**University of Electronic Science and Technology of China (UESTC)**, Chengdu, China
 
 - **Dual Bachelor's Degrees in Computer Science and Finance**
 - GPA: 3.88/4.0; Outstanding Undergraduate Thesis Award
 - First-Class Scholarship for Excellent Students (2017, 2018, 2019); Suzhou Industrial Park Scholarship (2017)
 - Top 10 School Athlete, UESTC (2017)
+
+</div>
+</div>
 
 ## SKILLS & LANGUAGES
 
@@ -147,73 +206,128 @@ Business–technology translation; customer discovery; POC validation; executive
 
 ## CERTIFICATIONS
 
-`Dec 2021`
+<div class="cv-entry">
+<div class="cv-date">Dec 2021</div>
+<div class="cv-body" markdown="1">
 
 [AWS Certified Machine Learning – Specialty](https://aws.amazon.com/certification/certified-machine-learning-specialty/)
 
-`Dec 2020`
+</div>
+</div>
+
+<div class="cv-entry">
+<div class="cv-date">Dec 2020</div>
+<div class="cv-body" markdown="1">
 
 [AWS Certified Solutions Architect – Associate](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
 
+</div>
+</div>
+
 ## LEADERSHIP & COMMUNITY
 
-`Apr 2021 – Apr 2022`
+<div class="cv-entry">
+<div class="cv-date">Apr 2021 – Apr 2022</div>
+<div class="cv-body" markdown="1">
 
-__AWS Community Builder, [Amazon Web Services](https://aws.amazon.com/)__, Singapore
+**AWS Community Builder, [Amazon Web Services](https://aws.amazon.com/)**, Singapore
 
 - Published 20+ technical articles on serverless architecture and machine learning on AWS; partnered with AWS engineers to beta-test new services, including AWS Amplify.
 
-`Jul 2018 – Jul 2019`
+</div>
+</div>
 
-__Head, Innovation and Entrepreneurship Workshop__, UESTC
+<div class="cv-entry">
+<div class="cv-date">Jul 2018 – Jul 2019</div>
+<div class="cv-body" markdown="1">
 
-`Jul 2017 – Jul 2018`
+**Head, Innovation and Entrepreneurship Workshop**, UESTC
 
-__Team Leader, Data Science Group, Innovation and Entrepreneurship Workshop__, UESTC
+</div>
+</div>
+
+<div class="cv-entry">
+<div class="cv-date">Jul 2017 – Jul 2018</div>
+<div class="cv-body" markdown="1">
+
+**Team Leader, Data Science Group, Innovation and Entrepreneurship Workshop**, UESTC
+
+</div>
+</div>
 
 ## RESEARCH & PUBLICATIONS
 
-`2020`
+<div class="cv-entry">
+<div class="cv-date">2020</div>
+<div class="cv-body" markdown="1">
 
-__Co-author, ["Surviving Covid-19: Recovery Curves of Mall Traffic in China"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3613294)__
+**Co-author, ["Surviving Covid-19: Recovery Curves of Mall Traffic in China"](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3613294)**
 
 - Applied the Bass diffusion model to measure the impact of COVID-19 on China's real economy and its recovery curve. Findings were adopted by China's Ministry of Commerce as reference data for economic recovery.
 
-`2020`
+</div>
+</div>
 
-__Lead Author, ["The Causal Impact of Mall Entry of Incumbents: The Role of Substitution, Agglomeration, and Life Cycle"](https://www.abstractsonline.com/pp8/#!/9092/presentation/584)__
+<div class="cv-entry">
+<div class="cv-date">2020</div>
+<div class="cv-body" markdown="1">
+
+**Lead Author, ["The Causal Impact of Mall Entry of Incumbents: The Role of Substitution, Agglomeration, and Life Cycle"](https://www.abstractsonline.com/pp8/#!/9092/presentation/584)**
 
 - Examined the mechanisms driving customer transactions in shopping malls, including agglomeration and substitution effects across business-district life cycles. The paper was accepted and presented at [INFORMS Marketing Science Conference 2020](https://conferences.fuqua.duke.edu/isms/).
 
+</div>
+</div>
+
 ## SELECTED PROJECTS
 
-`2019`
+<div class="cv-entry">
+<div class="cv-date">2019</div>
+<div class="cv-body" markdown="1">
 
-__Document Search Robot Using Amazon Lex and Amazon Elasticsearch Service__
+**Document Search Robot Using Amazon Lex and Amazon Elasticsearch Service**
 
 - Built a serverless document-search bot on AWS Lex and Amazon Elasticsearch, with S3 ingestion, Lambda functions, Cognito authentication, and CloudFront deployment.
 - Completed a two-week AWS training covering AI services, image recognition, and cloud architecture through 20 hands-on experiments.
 
-`2018`
+</div>
+</div>
 
-__Multi-label Text Classification Research__
+<div class="cv-entry">
+<div class="cv-date">2018</div>
+<div class="cv-body" markdown="1">
+
+**Multi-label Text Classification Research**
 
 - Built hierarchical attention networks and a gcForest ensemble for multi-label classification of high-school exam questions by subject, achieving state-of-the-art F1 performance.
 - Used TF-IDF and Word2Vec preprocessing, and compared CNN, Char-CNN, random forest, and SVM baselines.
 
-`2018`
+</div>
+</div>
 
-__Hate Speech Detection with Deep Learning__
+<div class="cv-entry">
+<div class="cv-date">2018</div>
+<div class="cv-body" markdown="1">
+
+**Hate Speech Detection with Deep Learning**
 
 - Designed a data-collection pipeline and built Chinese and English datasets for hate-speech detection across diverse social-media platforms.
 - Built a deep convolutional network with a block attention module, improving F1 by 7 percentage points on English and 3 percentage points on Chinese corpora.
 
-`2017–2018`
+</div>
+</div>
 
-__Constructing Topical Concept Taxonomy with Adaptive Local Embedding and Clustering__
+<div class="cv-entry">
+<div class="cv-date">2017–2018</div>
+<div class="cv-body" markdown="1">
+
+**Constructing Topical Concept Taxonomy with Adaptive Local Embedding and Clustering**
 
 - Applied non-negative matrix factorization and hierarchical clustering to construct a topical taxonomy recursively.
 - Built a hierarchical co-clustering module with non-negative matrix tri-factorization and a greedy minimum-spanning-tree approach for concept extraction.
+
+</div>
+</div>
 
 ---
 
