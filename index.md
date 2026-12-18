@@ -30,7 +30,6 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 </div>
 
 <div class="cv-focus">
-<span class="cv-focus-label">Focus areas</span>
 <span class="cv-focus-item">Early-stage LLM commercialization</span>
 <span class="cv-focus-item">LLM industry solutions &amp; ecosystem</span>
 <span class="cv-focus-item">Cloud solution architecture</span>
@@ -45,7 +44,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">Dec 2026 – Present</div>
 <div class="cv-body" markdown="1">
 
-**AI Solution Architect, [DeepSeek](https://www.deepseek.com/)**, Beijing, China
+**[DeepSeek](https://www.deepseek.com/)**, Hangzhou, China
+
+<div class="cv-job-title"><strong>AI Solution Architect</strong></div>
 
 - Lead exploratory solution work for DeepSeek's early commercialization phase — from high-value use-case discovery and solution design to prototyping product concepts and go-to-market approaches.
 - Work across research, product, and engineering teams to translate frontier model capabilities into feasible commercial solutions.
@@ -92,7 +93,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">Apr 2022 – Sep 2022</div>
 <div class="cv-body" markdown="1">
 
-**Cloud Infrastructure Engineer (Intern), Beijing Qianxiang Private Fund Management Co., Ltd.**, Shanghai, China
+**Beijing Qianxiang Private Fund Management Co., Ltd.**, Beijing, China
+
+<div class="cv-job-title"><strong>Cloud Infrastructure Engineer (Intern)</strong></div>
 
 - Built and operated the company's cloud platform for high-frequency quantitative trading, supporting daily trading activity in the tens of billions of RMB.
 - Introduced and optimized elastic scheduling of cloud resources, reducing latency on critical trading paths and improving strategy execution.
@@ -105,7 +108,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">Oct 2021 – Mar 2022</div>
 <div class="cv-body" markdown="1">
 
-**Deep Learning Algorithm Engineer (Intern), Shanghai Qianxiang Asset Management Co., Ltd.**, Shanghai, China
+**Shanghai Qianxiang Asset Management Co., Ltd.**, Shanghai, China
+
+<div class="cv-job-title"><strong>Deep Learning Algorithm Engineer (Intern)</strong></div>
 
 - Explored NLP for quantitative investment, evaluating BERT and Transformer architectures on live futures data to improve strategy prediction and returns.
 - Built and iterated NLP models for large-scale alternative text — news, earnings reports, and analyst notes — for sentiment analysis, event extraction, and topic modeling.
@@ -118,7 +123,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">Oct 2020 – Oct 2021</div>
 <div class="cv-body" markdown="1">
 
-**Co-founder &amp; CTO, Poodle Finance**, Singapore
+**Poodle Finance**, Singapore
+
+<div class="cv-job-title"><strong>Co-founder &amp; CTO</strong></div>
 
 - Co-founded a startup and led development of its core product: a natural-language-based value-investing platform supported by NUS startup funding and The Furnace incubator.
 - Built a data-intelligence engine that used language models to transform unstructured information into structured insights on company growth, valuation, and financial health, creating an automated fundamental-analysis pipeline across financial reports, high-frequency market data, and alternative text.
@@ -131,7 +138,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">Sep 2019 – Aug 2020</div>
 <div class="cv-body" markdown="1">
 
-**Machine Learning Engineer, Shanghai Scishang Data Technology Co., Ltd.**, Shanghai, China
+**Shanghai Scishang Data Technology Co., Ltd.**, Shanghai, China
+
+<div class="cv-job-title"><strong>Machine Learning Engineer</strong></div>
 
 - Built time-series forecasting models for shopping-mall foot traffic across 1,000+ large malls in China using XGBoost and deep learning, producing six-month forecasts with confidence intervals.
 - Created an interpretable traffic-source analysis system using an optimized SHAP algorithm; the modeling approach became an industry standard.
@@ -143,7 +152,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">Jul 2018 – Sep 2018;<br>Jul 2019 – Sep 2019</div>
 <div class="cv-body" markdown="1">
 
-**Solutions Architect Intern, Amazon Web Services (AWS) China**
+**Amazon Web Services (AWS) China**
+
+<div class="cv-job-title"><strong>Solutions Architect Intern</strong></div>
 
 - Designed a serverless machine-learning deployment solution on AWS, enabling a client's data team to stream incremental data to models while the AI team managed model updates, versioning, and real-time predictions.
 - Built a website log analysis system with dashboards for user-perceived latency, availability reporting, and daily alarm triggers.
@@ -155,7 +166,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">Jun 2017 – Jul 2019</div>
 <div class="cv-body" markdown="1">
 
-**NLP Engineer &amp; Research Assistant, Electronic Commerce Lab, School of Economics and Management, UESTC**, Chengdu, China
+**Electronic Commerce Lab, School of Economics and Management, UESTC**, Chengdu, China
+
+<div class="cv-job-title"><strong>NLP Engineer &amp; Research Assistant</strong></div>
 
 - Proposed an unsupervised hierarchical topic model based on non-negative matrix factorization to generate layered taxonomies from massive unstructured text; implemented large-scale sparse-matrix computation with Hadoop and Spark.
 - Integrated deep convolutional networks with a block attention mechanism for hate-speech detection, improving F1 by 7 percentage points on English corpora and 3 percentage points on Chinese corpora.
@@ -167,7 +180,9 @@ I combine technical depth in cloud-native architecture, NLP, and applied ML with
 <div class="cv-date">2016</div>
 <div class="cv-body" markdown="1">
 
-**Hardware Solution Test Engineer, Chengdu ACTi Technology &amp; Development Co., Ltd.**, Chengdu, China
+**Chengdu ACTi Technology &amp; Development Co., Ltd.**, Chengdu, China
+
+<div class="cv-job-title"><strong>Hardware Solution Test Engineer</strong></div>
 
 - Rotated from assembly-line work to module development, designing electronic circuits and conducting performance tests for customer requirements.
 - Developed a sorting machine to resolve mixed-screw issues on the production line and improve efficiency.

@@ -225,6 +225,11 @@ strong {
 	margin: 0 0 0.2em;
 }
 
+.cv-entry .cv-body .cv-job-title {
+	margin: 0.7em 0 0.2em;
+	line-height: 1.4;
+}
+
 .cv-profile p {
 	margin-bottom: 0.55em;
 }
@@ -246,16 +251,6 @@ strong {
 	border-top: 1px solid #e5e5e5;
 	font-size: 0.9em;
 	line-height: 1.5;
-}
-
-.cv-focus-label {
-	display: block;
-	margin-bottom: 0.1em;
-	color: #a00;
-	font-size: 0.78em;
-	font-weight: bold;
-	letter-spacing: 0.06em;
-	text-transform: uppercase;
 }
 
 .cv-focus-item {
