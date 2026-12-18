@@ -19,13 +19,13 @@ AI Solution Architect working at the intersection of large language models, clou
 
 <div class="cv-profile" markdown="1">
 
-AI Solution Architect with a background in large language models, applied machine learning, and quantitative finance. I work at the intersection of business and engineering — turning market and customer needs into cloud solutions, business models, and products that scale.
+AI Solution Architect with a background in large language models, applied machine learning, and quantitative finance, bridging business and engineering to turn market and customer needs into cloud solutions, business models, and products that scale.
 
-My work spans early-stage LLM commercialization, industry solution strategy, public-cloud pricing and business design, and go-to-market — from customer discovery and solution architecture through POC validation, commercial rollout, delivery, and ecosystem partnerships.
+Experience spans early-stage LLM commercialization, industry solution strategy, public-cloud pricing and business design, and go-to-market — from customer discovery and solution architecture through POC validation, commercial rollout, delivery, and ecosystem partnerships.
 
-**At DeepSeek,** I lead early-stage solution exploration for foundation models, working across research, product, and engineering to translate frontier capabilities into commercially viable solutions. **Previously at Huawei Cloud,** I owned LLM industry solution strategy, led the AI business for the gaming vertical with revenue-growth accountability, and designed pricing and business models for public-cloud AI and big-data services, including strategic LLM and agent services.
+**At DeepSeek,** lead early-stage solution exploration for foundation models, working across research, product, and engineering to translate frontier capabilities into commercially viable solutions. **Previously at Huawei Cloud,** owned LLM industry solution strategy, led the AI business for the gaming vertical with revenue-growth accountability, and designed pricing and business models for public-cloud AI and big-data services, including strategic LLM and agent services.
 
-I pair technical depth in cloud-native architecture, NLP, and applied ML with commercial fluency in pricing, profitability, and go-to-market strategy. Earlier work includes building cloud platforms for high-frequency quantitative trading, applying NLP to quantitative investment, and co-founding a natural-language value-investing startup.
+Technical depth in cloud-native architecture, NLP, and applied ML pairs with commercial fluency in pricing, profitability, and go-to-market strategy. Earlier work includes building cloud platforms for high-frequency quantitative trading, applying NLP to quantitative investment, and co-founding a natural-language value-investing startup.
 
 </div>
 
@@ -50,9 +50,9 @@ I pair technical depth in cloud-native architecture, NLP, and applied ML with co
 
 <div class="cv-narrative" markdown="1">
 
-I lead exploratory solution work for DeepSeek's early commercialization phase — from high-value use-case discovery and solution design to prototyping product concepts and go-to-market approaches. Working across research, product, and engineering teams, I translate frontier model capabilities into feasible commercial solutions.
+Lead exploratory solution work for DeepSeek's early commercialization phase — from high-value use-case discovery and solution design to prototyping product concepts and go-to-market approaches. Work across research, product, and engineering teams to translate frontier model capabilities into feasible commercial solutions.
 
-I track market demand, the competitive landscape, and pricing dynamics to inform early commercialization strategy.
+Track market demand, the competitive landscape, and pricing dynamics to inform early commercialization strategy.
 
 </div>
 
@@ -67,22 +67,22 @@ I track market demand, the competitive landscape, and pricing dynamics to inform
 <div class="cv-subrole">
 <div class="cv-subrole-title"><strong>LLM Industry Solution Architect</strong><span class="cv-role-date">Apr 2026 – Nov 2026</span></div>
 <div class="cv-narrative">
-<p>I owned solution strategy for Huawei Cloud's newly formed LLM industry vertical, designing cloud architectures across compute resources, data-center operations, and global compute-and-storage networks for large-model companies. I also partnered with ecosystem teams to co-design joint solutions and commercial models with leading LLM vendors.</p>
-<p>I supported vendors end-to-end through POC validation, commercialization, delivery, and customer relationship management, while continuously enabling new state-of-the-art models on Huawei's Ascend ecosystem.</p>
+<p>Owned solution strategy for Huawei Cloud's newly formed LLM industry vertical, designing cloud architectures across compute resources, data-center operations, and global compute-and-storage networks for large-model companies. Partnered with ecosystem teams to co-design joint solutions and commercial models with leading LLM vendors.</p>
+<p>Supported vendors end-to-end through POC validation, commercialization, delivery, and customer relationship management, while continuously enabling new state-of-the-art models on Huawei's Ascend ecosystem.</p>
 </div>
 </div>
 <div class="cv-subrole">
 <div class="cv-subrole-title"><strong>Internet AI Solution Architect (Gaming)</strong><span class="cv-role-date">May 2024 – Apr 2026</span></div>
 <div class="cv-narrative">
-<p>As solution architect and AI business lead for Huawei Cloud's gaming vertical, I was accountable for revenue-growth targets and solution competitiveness. I drove adoption of LLMs, agents, and cloud gaming in China's gaming industry, and replicated successful practices in Latin America and Asia-Pacific.</p>
-<p>I helped shape capability upgrades across core cloud products and strengthened Huawei Cloud's gaming solution portfolio.</p>
+<p>Served as solution architect and AI business lead for Huawei Cloud's gaming vertical, accountable for revenue-growth targets and solution competitiveness. Drove adoption of LLMs, agents, and cloud gaming in China's gaming industry, and replicated successful practices in Latin America and Asia-Pacific.</p>
+<p>Helped shape capability upgrades across core cloud products and strengthened Huawei Cloud's gaming solution portfolio.</p>
 </div>
 </div>
 <div class="cv-subrole">
 <div class="cv-subrole-title"><strong>Public Cloud Pricing &amp; Business Design</strong><span class="cv-role-date">Oct 2022 – May 2024</span></div>
 <div class="cv-narrative">
-<p>I owned business design and pricing for Huawei Cloud's public-cloud AI and big-data services, leading end-to-end commercial design for new LLM, agent, and data-lake services — covering business models, value positioning, profitability, competitive pricing, and go-to-market reviews. I designed the pricing strategy for strategic LLM services, which was approved by management and launched successfully to support business targets.</p>
-<p>I presented key proposals and recommendations directly to the President of Huawei Cloud and the President of the Public Cloud Business Unit, and contributed to business-model design, pricing, and profitability analysis for a national strategic project.</p>
+<p>Owned business design and pricing for Huawei Cloud's public-cloud AI and big-data services, leading end-to-end commercial design for new LLM, agent, and data-lake services — covering business models, value positioning, profitability, competitive pricing, and go-to-market reviews. Designed the pricing strategy for strategic LLM services, which was approved by management and launched successfully to support business targets.</p>
+<p>Presented key proposals and recommendations directly to the President of Huawei Cloud and the President of the Public Cloud Business Unit, and contributed to business-model design, pricing, and profitability analysis for a national strategic project.</p>
 </div>
 </div>
 </div>
@@ -99,9 +99,9 @@ I track market demand, the competitive landscape, and pricing dynamics to inform
 
 <div class="cv-narrative" markdown="1">
 
-I built and operated the firm's cloud platform for high-frequency quantitative trading, supporting daily trading activity in the tens of billions of RMB. I introduced and optimized elastic scheduling of cloud resources to reduce latency on critical trading paths and improve strategy execution.
+Built and operated the firm's cloud platform for high-frequency quantitative trading, supporting daily trading activity in the tens of billions of RMB. Introduced and optimized elastic scheduling of cloud resources to reduce latency on critical trading paths and improve strategy execution.
 
-I independently designed and implemented company-wide cost monitoring and real-time cost attribution for every trade and resource, reducing technology operating costs by 15%.
+Independently designed and implemented company-wide cost monitoring and real-time cost attribution for every trade and resource, reducing technology operating costs by 15%.
 
 </div>
 
@@ -118,9 +118,9 @@ I independently designed and implemented company-wide cost monitoring and real-t
 
 <div class="cv-narrative" markdown="1">
 
-I explored NLP for quantitative investment, evaluating BERT and Transformer architectures on live futures data to improve strategy prediction and returns. I built and iterated NLP models for large-scale alternative text data — news, earnings reports, and analyst notes — for sentiment analysis, event extraction, and topic modeling.
+Explored NLP for quantitative investment, evaluating BERT and Transformer architectures on live futures data to improve strategy prediction and returns. Built and iterated NLP models for large-scale alternative text data — news, earnings reports, and analyst notes — for sentiment analysis, event extraction, and topic modeling.
 
-I extracted multiple effective alpha factors from unstructured text to support data-driven investment decisions.
+Extracted multiple effective alpha factors from unstructured text to support data-driven investment decisions.
 
 </div>
 
@@ -137,9 +137,9 @@ I extracted multiple effective alpha factors from unstructured text to support d
 
 <div class="cv-narrative" markdown="1">
 
-I co-founded Poodle Finance and led development of its core product — a natural-language value-investing platform backed by NUS startup funding and The Furnace incubator. I built a data-intelligence engine that used language models to turn unstructured information into structured insights on company growth, valuation, and financial health. The engine automated a fundamental-analysis pipeline across financial reports, high-frequency market data, and alternative text.
+Co-founded Poodle Finance and led development of its core product — a natural-language value-investing platform backed by NUS startup funding and The Furnace incubator. Built a data-intelligence engine that used language models to turn unstructured information into structured insights on company growth, valuation, and financial health. The engine automated a fundamental-analysis pipeline across financial reports, high-frequency market data, and alternative text.
 
-I designed a highly available, elastic cloud-native architecture using serverless computing and global data replication, achieving zero-downtime disaster recovery while optimizing cost structure.
+Designed a highly available, elastic cloud-native architecture using serverless computing and global data replication, achieving zero-downtime disaster recovery while optimizing cost structure.
 
 </div>
 
@@ -156,9 +156,9 @@ I designed a highly available, elastic cloud-native architecture using serverles
 
 <div class="cv-narrative" markdown="1">
 
-I built time-series forecasting models for shopping-mall foot traffic across 1,000+ large malls in China. Using XGBoost and deep learning, I produced six-month forecasts with confidence intervals.
+Built time-series forecasting models for shopping-mall foot traffic across 1,000+ large malls in China, using XGBoost and deep learning to produce six-month forecasts with confidence intervals.
 
-I created an interpretable traffic-source analysis system using an optimized SHAP algorithm; the modeling approach became an industry standard.
+Created an interpretable traffic-source analysis system using an optimized SHAP algorithm; the modeling approach became an industry standard.
 
 </div>
 
@@ -175,9 +175,9 @@ I created an interpretable traffic-source analysis system using an optimized SHA
 
 <div class="cv-narrative" markdown="1">
 
-I designed a serverless machine-learning deployment solution on AWS, enabling a client's data team to stream incremental data to models while the AI team managed model updates, versioning, and real-time predictions.
+Designed a serverless machine-learning deployment solution on AWS, enabling a client's data team to stream incremental data to models while the AI team managed model updates, versioning, and real-time predictions.
 
-I built a website log analysis system with dashboards for user-perceived latency, availability reporting, and daily alerts.
+Built a website log analysis system with dashboards for user-perceived latency, availability reporting, and daily alerts.
 
 </div>
 
@@ -194,9 +194,9 @@ I built a website log analysis system with dashboards for user-perceived latency
 
 <div class="cv-narrative" markdown="1">
 
-I proposed an unsupervised hierarchical topic model based on non-negative matrix factorization to generate layered taxonomies from massive unstructured text, and implemented large-scale sparse-matrix computation with Hadoop and Spark.
+Proposed an unsupervised hierarchical topic model based on non-negative matrix factorization to generate layered taxonomies from massive unstructured text, and implemented large-scale sparse-matrix computation with Hadoop and Spark.
 
-I integrated deep convolutional networks with a block attention mechanism for hate-speech detection, improving F1 by 7 percentage points on English corpora and 3 percentage points on Chinese corpora.
+Integrated deep convolutional networks with a block attention mechanism for hate-speech detection, improving F1 by 7 percentage points on English corpora and 3 percentage points on Chinese corpora.
 
 </div>
 
@@ -213,9 +213,9 @@ I integrated deep convolutional networks with a block attention mechanism for ha
 
 <div class="cv-narrative" markdown="1">
 
-I rotated from assembly-line work to module development, designing electronic circuits and conducting performance tests against customer requirements.
+Rotated from assembly-line work to module development, designing electronic circuits and conducting performance tests against customer requirements.
 
-I developed a sorting machine that resolved mixed-screw issues on the production line and improved efficiency.
+Developed a sorting machine that resolved mixed-screw issues on the production line and improved efficiency.
 
 </div>
 
