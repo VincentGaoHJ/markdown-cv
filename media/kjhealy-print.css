@@ -130,6 +130,8 @@ h1+p {
 	/*subtitle*/
 	font-style: italic;
 	font-size: 110%;
+	margin-top: 0.55em;
+	line-height: 1.5;
 }
 
 h2 {
@@ -254,5 +256,4 @@ strong {
 	line-height: 1.4;
 	white-space: nowrap;
 }
-
 
