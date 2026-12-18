@@ -247,6 +247,14 @@ h2, h3 {
 	line-height: 1.5;
 }
 
+.cv-entry .cv-body .cv-narrative p {
+	margin: 0 0 0.55em;
+}
+
+.cv-entry .cv-body .cv-narrative p:last-child {
+	margin-bottom: 0;
+}
+
 .cv-profile p {
 	margin-bottom: 0.85em;
 }

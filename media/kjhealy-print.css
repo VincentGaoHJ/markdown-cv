@@ -230,6 +230,14 @@ strong {
 	line-height: 1.4;
 }
 
+.cv-entry .cv-body .cv-narrative p {
+	margin: 0 0 0.4em;
+}
+
+.cv-entry .cv-body .cv-narrative p:last-child {
+	margin-bottom: 0;
+}
+
 .cv-profile p {
 	margin-bottom: 0.55em;
 }
