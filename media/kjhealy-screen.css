@@ -195,8 +195,15 @@ strong {
 
 /* --- CV layout: entry grid, date column and responsive layout --- */
 
-#webaddress {
-	width: 65%;
+body {
+	width: min(calc(100% - 32px), 1267px);
+	margin: 1em auto;
+}
+
+h1, p, ul, #webaddress {
+	left: 418px;
+	width: calc(100% - 418px);
+	max-width: 824px;
 }
 
 h2, h3 {
@@ -267,6 +274,7 @@ h2, h3 {
 
 @media only screen and (max-width: 991px) {
 	body {
+		width: auto;
 		margin: 1.25rem 1.25rem 2rem;
 		font-size: 90%;
 		line-height: 1.55;
@@ -305,6 +313,10 @@ h2, h3 {
 		position: static;
 		left: auto;
 		width: auto;
+	}
+
+	h1, p, ul, #webaddress {
+		max-width: none;
 	}
 
 	p {
