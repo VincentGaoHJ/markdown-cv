@@ -21,16 +21,16 @@ AI Solution Architect working at the intersection of large language models, clou
 
 AI Solution Architect with a background in large language models, applied machine learning, and quantitative finance, bridging business and engineering to turn market and customer needs into cloud solutions, business models, and products that scale.
 
-Experience spans early-stage LLM commercialization, industry solution strategy, public-cloud pricing and business design, and go-to-market — from customer discovery and solution architecture through POC validation, commercial rollout, delivery, and ecosystem partnerships.
+Experience spans early-stage commercialization, industry solution strategy, public-cloud pricing and business design, and go-to-market — from customer discovery and solution architecture through POC validation, commercial rollout, delivery, and ecosystem partnerships.
 
-**At DeepSeek,** lead early-stage solution exploration for foundation models, working across research, product, and engineering to translate frontier capabilities into commercially viable solutions. **Previously at Huawei Cloud,** owned LLM industry solution strategy, led the AI business for the gaming vertical with revenue-growth accountability, and designed pricing and business models for public-cloud AI and big-data services, including strategic LLM and agent services.
+**At DeepSeek,** lead early-stage commercialization exploration, focusing on B2B commercial partnerships and new business directions, and working across research, product, and engineering teams to translate frontier capabilities into viable commercial solutions. **Previously at Huawei Cloud,** owned LLM industry solution strategy, led the AI business for the gaming vertical with revenue-growth accountability, and designed pricing and business models for public-cloud AI and big-data services, including strategic LLM and agent services.
 
 Technical depth in cloud-native architecture, NLP, and applied ML pairs with commercial fluency in pricing, profitability, and go-to-market strategy. Earlier work includes building cloud platforms for high-frequency quantitative trading, applying NLP to quantitative investment, and co-founding a natural-language value-investing startup.
 
 </div>
 
 <div class="cv-focus">
-<span class="cv-focus-item">Early-stage LLM commercialization</span>
+<span class="cv-focus-item">Early-stage commercialization &amp; B2B partnerships</span>
 <span class="cv-focus-item">LLM industry solutions &amp; ecosystem</span>
 <span class="cv-focus-item">Cloud solution architecture</span>
 <span class="cv-focus-item">Public-cloud pricing and business design</span>
@@ -50,7 +50,7 @@ Technical depth in cloud-native architecture, NLP, and applied ML pairs with com
 
 <div class="cv-narrative" markdown="1">
 
-Lead exploratory solution work for DeepSeek's early commercialization phase — from high-value use-case discovery and solution design to prototyping product concepts and go-to-market approaches. Work across research, product, and engineering teams to translate frontier model capabilities into feasible commercial solutions.
+Lead early-stage commercialization exploration for DeepSeek, focusing on B2B commercial partnerships and new business directions. Work across research, product, and engineering teams to translate frontier capabilities into viable commercial solutions.
 
 Track market demand, the competitive landscape, and pricing dynamics to inform early commercialization strategy.
 
